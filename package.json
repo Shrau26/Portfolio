@@ -1,0 +1,16 @@
+{
+  "name": "shravani-portfolio",
+  "version": "1.0.0",
+  "description": "Shravani Kadam - Personal Portfolio (React)",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --outfile=dist/bundle.js --jsx=automatic --loader:.js=jsx --loader:.css=css --define:process.env.NODE_ENV='\"production\"' --minify",
+    "dev":   "esbuild src/main.jsx --bundle --outfile=dist/bundle.js --jsx=automatic --loader:.js=jsx --loader:.css=css --define:process.env.NODE_ENV='\"development\"' --sourcemap --watch"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}
